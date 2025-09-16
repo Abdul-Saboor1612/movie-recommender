@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/ratings.csv
+data/movies.csvdata/ratings.csv
+data/movies.csv
